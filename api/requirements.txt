@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+keras
+tensorflow-cpu
+pillow
+numpy
+huggingface_hub
